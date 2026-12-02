@@ -2,7 +2,7 @@
 
 > Repositorio personal con las actividades, prácticas y proyectos del módulo de DWES.
 
-|                       |                                          |
+                                                                 
 | --------------------- | ---------------------------------------- |
 | **Alumno**            | Antonio Jesús Luque Moreno               |
 | **Ciclo**             | 2.º Desarrollo de Aplicaciones Web (DAW) |

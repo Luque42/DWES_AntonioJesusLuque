@@ -1,51 +1,51 @@
-#  Desarrollo Web en Entorno Servidor (DWES)
+# Desarrollo Web en Entorno Servidor (DWES)
 
 > Repositorio personal con las actividades, prácticas y proyectos del módulo de DWES.
 
-                                                                 
-| --------------------- | ---------------------------------------- |
-| **Alumno**            | Antonio Jesús Luque Moreno               |
-| **Ciclo**             | 2.º Desarrollo de Aplicaciones Web (DAW) |
-| **Curso académico**   | 2026/2027                                |
+| Datos             |                                          |
+| ----------------- | ---------------------------------------- |
+| **Alumno**        | Antonio Jesús Luque Moreno               |
+| **Ciclo**         | 2.º Desarrollo de Aplicaciones Web (DAW) |
+| **Curso**         | 2026/2027                                |
 
-##  Sobre el módulo
+## Sobre el módulo
 
-El módulo de **Desarrollo Web en Entorno Servidor (DWES)** se centra en crear aplicaciones web dinámicas con tecnologías que se ejecutan en el servidor.
+DWES se centra en crear aplicaciones web dinámicas con tecnologías que se ejecutan en el servidor. A lo largo del curso trabajo con:
 
-A lo largo del curso trabajaremos con:
+- **PHP** y programación orientada a objetos.
+- **Bases de datos** y acceso a datos.
+- **Laravel**, uno de los frameworks más usados del ecosistema PHP.
+- **Servicios web REST** para comunicar aplicaciones entre sí.
 
-* **PHP** y programación orientada a objetos.
-* **Bases de datos** y acceso a datos.
-* **Laravel**, uno de los frameworks más usados del ecosistema PHP.
-* **Servicios web REST** para comunicar aplicaciones entre sí.
+## Unidades didácticas
 
-Este repositorio irá creciendo con las actividades, prácticas y proyectos que desarrolle durante el curso.
+| UD | Nombre                            | Carpeta                              |
+| -- | --------------------------------- | ------------------------------------ |
+| 1  | Arquitecturas Web                 | `ud01-arquitecturas-web`             |
+| 2  | Lenguaje PHP                      | `ud02-lenguaje-php`                  |
+| 3  | PHP POO                           | `ud03-php-poo`                       |
+| 4  | Acceso a Datos                    | `ud04-acceso-datos`                  |
+| 5  | Programación Web y Herramientas   | `ud05-programacion-web-herramientas` |
+| 6  | Framework Laravel                 | `ud06-laravel`                       |
+| 7  | Aplicaciones Web Dinámicas (REST) | `ud07-rest`                          |
+| 8  | Híbridas                          | `ud08-hibridas`                      |
 
-##  Unidades didácticas
+## Tecnologías y herramientas
 
-| UD | Nombre                             |
-| -- | ---------------------------------- |
-| 1  | Arquitecturas Web                  |
-| 2  | Lenguaje PHP                       |
-| 3  | PHP POO                            |
-| 4  | Acceso a Datos                     |
-| 5  | Programación Web y Herramientas    |
-| 6  | Framework Laravel                  |
-| 7  | Aplicaciones Web Dinámicas (REST)  |
-| 8  | Híbridas                           |
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
-##  Tecnologías y herramientas
+También: APIs REST y JSON.
 
-* PHP y POO
-* HTML, CSS y JavaScript
-* SQL (bases de datos relacionales)
-* Laravel
-* APIs REST y JSON
-* Git y GitHub
+## Organización del repositorio
 
-##  Organización del repositorio
-
-Cada unidad didáctica tiene su propia carpeta, donde se guardan sus actividades, evidencias y prácticas:
+Cada unidad tiene su propia carpeta con sus actividades, evidencias y prácticas:
 
 ```text
 dwes/
@@ -59,6 +59,6 @@ dwes/
 └── ud08-hibridas/
 ```
 
-##  Notas
+## Notas
 
-Este repositorio tiene un fin educativo y refleja mi progreso durante el curso, por lo que el contenido puede cambiar a medida que avance el módulo.
+Este repositorio tiene un fin educativo y refleja mi progreso durante el curso, por lo que el contenido irá cambiando a medida que avance el módulo.
